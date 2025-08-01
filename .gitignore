@@ -1,0 +1,11 @@
+# Python sanal ortam klasörü
+myenv/
+
+# __pycache__ klasörleri
+__pycache__/
+
+# VS Code ayarları (kullanıyorsan)
+.vscode/
+
+# Derlenmiş Python dosyaları
+*.pyc
